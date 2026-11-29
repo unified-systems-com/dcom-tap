@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/unified-systems-com/dcom-tap/compare/v0.1.2...v0.2.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* requires TAP >=0.6.0. Core 0.6.0 refuses the pack's old GRIFT header (spine 1, batch 1), and older cores are not supported.
+
+### Features
+
+* restamp the dimension pack at the TAP 0.6.0 record floors ([1316df3](https://github.com/unified-systems-com/dcom-tap/commit/1316df3b6126816afddd346f576e018ca12f11d3))
+
 ## [0.1.2](https://github.com/unified-systems-com/dcom-tap/compare/v0.1.1...v0.1.2) (2026-11-25)
 
 
