@@ -28,6 +28,6 @@ jobs:
     # Pinned to the tap v0.6.0 commit (Renovate does not track it): at that commit the
     # release workflow runs the compatibility-floor gate. The harness itself is still core
     # at the tag the manifest floor names.
-    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@4c715006f3a71a2442d68705e689978eed1760d7 # v0.6.0
+    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@273154773517dd53d7d3f43dafee332b38acb4b5 # v0.6.0
     with:
       plugin_slug: dcom
