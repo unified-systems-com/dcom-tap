@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/unified-systems-com/dcom-tap/compare/v0.2.0...v0.2.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/dcom-tap/issues/1760)) ([926e096](https://github.com/unified-systems-com/dcom-tap/commit/926e09652f068eb39811235d1c71a185a9c0498d))
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/dcom-tap/issues/1760)) ([0c02a7a](https://github.com/unified-systems-com/dcom-tap/commit/0c02a7aa068523f167f45ab9e8f0826cd868dde9))
+
 ## [0.2.0](https://github.com/unified-systems-com/dcom-tap/compare/v0.1.2...v0.2.0) (2026-11-29)
 
 
