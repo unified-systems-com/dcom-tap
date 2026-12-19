@@ -1,6 +1,6 @@
 manifest_version = "0"
 plugin_version = "0.2.1" # x-release-please-version
-requires_tap = ">=0.7.1"  # the boot-record identity block (tap#1759) and the fleet floor (tap#1760); core still refuses GRIFT headers below its record floors (the TAP 0.6.0 reset), which this pack states
+requires_tap = ">=0.9.0"  # the boot-record identity block (tap#1759) and the fleet floor (tap#1760); core still refuses GRIFT headers below its record floors (the TAP 0.6.0 reset), which this pack states
 slug = "dcom"
 name = "TAP dcom"
 description = "The design / configuration / operation axis as a dimension pack: four dimension nodes and the rules for stamping the `dcom` label on nodes and edges. Vocabulary substrate — no models, no edges, no pages, no collector, no credential, no network. Consumers inherit the axis by declaring `dcom` in depends_on."
