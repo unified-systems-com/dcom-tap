@@ -114,7 +114,7 @@ list there bounds the dimension. Core reads that list from the live node on ever
 other than `design`, `configuration` or `operation` is refused by the grid wherever it is written (a type's
 default dimensions, a bundle, a collector, a service call), and nothing in this plugin or an inheriting one
 checks it a second time. The list is the three value nodes' last segments, in the order of the table above.
-This needs a core that has the field (from 0.4.1); the manifest's `requires_tap` floor is now `>=0.7.1`, the fleet floor (tap#1760) that carries the boot-record identity block (tap#1759) on top of the TAP 0.6.0 record-floor reset.
+This needs a core that has the field (from 0.4.1); the manifest's `requires_tap` floor is now `>=0.10.0-rc.1`, the first tap 0.10 candidate. Tap 0.10 is a breaking release: it boots fresh grids only, and it requires every boot record to state `install.offline` and every edge type to state `at_most_one_live_per_source` (tap#1760).
 
 #### Acceptance Criteria
 
