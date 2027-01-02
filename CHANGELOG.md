@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/unified-systems-com/dcom-tap/compare/v0.3.0...v0.3.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* require tap 0.10.0 ([ed97af2](https://github.com/unified-systems-com/dcom-tap/commit/ed97af2b1140deac27fd427d3754a7732e5dd0b8))
+* require tap 0.10.0 ([c76ce03](https://github.com/unified-systems-com/dcom-tap/commit/c76ce031c691874403f63e6aced36aaacfa8af01))
+
 ## [0.3.0](https://github.com/unified-systems-com/dcom-tap/compare/v0.2.1...v0.3.0) (2026-12-31)
 
 

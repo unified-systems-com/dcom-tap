@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.3.0" # x-release-please-version
+plugin_version = "0.3.1" # x-release-please-version
 requires_tap = ">=0.10.0"  # tap 0.10 is a breaking release: it boots fresh grids only, and it requires install.offline in boot records and at_most_one_live_per_source on edge types (unified-systems-com/tap#1760)
 slug = "dcom"
 name = "TAP dcom"
@@ -23,4 +23,4 @@ dimension = "grift/dimensions.grift.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure (empty) + self, offline, credential-free. The consumer flips self to editable."
-sha256 = "93ad747aeb30c0677d3fc805aa44b47825e28419bb48dc65f4d364dcfc78d8bc"
+sha256 = "5d99391785f1c23029dc305a2b3a92c158011aab3d75480cec9406441f98a675"
